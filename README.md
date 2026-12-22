@@ -39,3 +39,6 @@ This is a community project, and suggestions or pull requests are always appreci
 
 **Основной сайт:** [https://cbg.fmhy.bid](https://cbg.fmhy.bid)
 
+## License
+
+Original project material is source-available under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is not an open-source license. All contributor attribution, earlier grants and applicable third-party license terms are preserved.
